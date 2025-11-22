@@ -1,0 +1,6 @@
+tensorflow==2.12.0
+opencv-python
+flask
+numpy
+pillow
+# haarcascade_frontalface_default.xml get this from web
