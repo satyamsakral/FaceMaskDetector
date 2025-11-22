@@ -1,0 +1,26 @@
+env/
+__pycache__/
+*.pyd
+*.dll
+temp_model.h5
+
+# Dataset, models, and large binary artifacts
+dataset/
+*.h5
+*.ckpt
+
+# Python
+*.pyc
+
+# Secrets / env
+.env
+
+# Editor / OS
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs / misc
+*.log
+
